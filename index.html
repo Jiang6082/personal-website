@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Charles | Personal Website</title>
+    <meta
+      name="description"
+      content="A personal website with a home page, an about section, and a flexible photo journal for trips, timelines, and stories."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#home">Charles</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#pictures">Pictures</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero" id="home">
+          <div class="hero-copy">
+            <p class="eyebrow">Personal Website</p>
+            <h1>A home for your story, your people, and the places you keep returning to.</h1>
+            <p class="hero-text">
+              This design blends a personal landing page with a flexible photo journal, so your
+              website can feel both polished now and easy to grow later.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#pictures">Explore the gallery</a>
+              <a class="button button-secondary" href="#about">Read about me</a>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="floating-card floating-card-top">
+              <span>Trips</span>
+              <strong>12 places</strong>
+            </div>
+            <div class="hero-grid">
+              <article class="hero-tile hero-tile-large">
+                <p>Photo stories with room for memory, detail, and context.</p>
+              </article>
+              <article class="hero-tile hero-tile-small">
+                <span>By date</span>
+              </article>
+              <article class="hero-tile hero-tile-small accent">
+                <span>By mood</span>
+              </article>
+            </div>
+            <div class="floating-card floating-card-bottom">
+              <span>Journal notes</span>
+              <strong>Editable anytime</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="section intro-strip" aria-label="Highlights">
+          <article>
+            <p class="stat">01</p>
+            <h2>Feels personal</h2>
+            <p>
+              Warm editorial typography, cinematic color, and space for your voice instead of a
+              generic portfolio template.
+            </p>
+          </article>
+          <article>
+            <p class="stat">02</p>
+            <h2>Built to grow</h2>
+            <p>
+              The gallery is powered by content cards, so adding a new trip or memory is simple.
+            </p>
+          </article>
+          <article>
+            <p class="stat">03</p>
+            <h2>Mobile ready</h2>
+            <p>
+              Responsive sections, touch-friendly controls, and layouts that still feel deliberate
+              on a phone.
+            </p>
+          </article>
+        </section>
+
+        <section class="section about-section" id="about">
+          <div class="section-heading">
+            <p class="eyebrow">About Me</p>
+            <h2>Introduce who you are without sounding like a resume.</h2>
+          </div>
+
+          <div class="about-layout">
+            <article class="about-card about-lead">
+              <p>
+                I like websites that feel lived in. This one is designed for personal writing,
+                favorite places, photos that deserve captions, and the little details that make a
+                memory stick.
+              </p>
+            </article>
+            <article class="about-card">
+              <h3>What to put here</h3>
+              <p>
+                A short intro, what you care about, what you are building, and a few things that
+                make your life feel specific.
+              </p>
+            </article>
+            <article class="about-card">
+              <h3>Suggested voice</h3>
+              <p>
+                Friendly, direct, and thoughtful. More like a letter from you than a professional
+                bio.
+              </p>
+            </article>
+            <article class="about-card quote-card">
+              <p>
+                “This is where I collect the places I’ve been, what they looked like, and what they
+                felt like.”
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="section pictures-section" id="pictures">
+          <div class="section-heading">
+            <p class="eyebrow">Pictures</p>
+            <h2>A gallery that can organize memories in more than one way.</h2>
+            <p class="section-text">
+              Switch between travel albums, date-based entries, and story cards with extra context.
+              The content below is editable in one place through the JavaScript data file.
+            </p>
+          </div>
+
+          <div class="gallery-controls" role="tablist" aria-label="Gallery categories">
+            <button class="filter-button is-active" type="button" data-filter="trips">Trips</button>
+            <button class="filter-button" type="button" data-filter="dates">By date</button>
+            <button class="filter-button" type="button" data-filter="stories">Story notes</button>
+          </div>
+
+          <div class="gallery-layout">
+            <div class="gallery-rail">
+              <p class="gallery-rail-label">Collection notes</p>
+              <h3>One space, multiple ways to remember things.</h3>
+              <p id="gallery-description">
+                Trips work well for vacations and weekends away. Date entries help with a visual
+                diary. Story notes give you room for reflections, names, and details you do not
+                want to lose.
+              </p>
+            </div>
+            <div class="gallery-grid" id="gallery-grid" aria-live="polite"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
